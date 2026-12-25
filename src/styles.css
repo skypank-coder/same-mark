@@ -145,14 +145,14 @@ main,
 }
 .brand path {
   fill: none;
-  stroke-width: 3.4;
+  stroke-width: 4.4;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.tick-first {
+.stroke-first {
   stroke: var(--first);
 }
-.tick-second {
+.stroke-second {
   stroke: var(--second);
 }
 main {

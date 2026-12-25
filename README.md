@@ -1,10 +1,10 @@
-# Second Marker
+# Same Mark
 
-**Two students write the same answer. One gets 5, the other gets 2. Second Marker finds that before the marks go back.**
+**Two students write the same answer. One gets 5, the other gets 2. Same Mark finds that before the marks go back.**
 
-Most AI tools for teachers mark the student. This one checks the marking. A teacher loads the answers they have already marked, and Second Marker points to answers that read alike but got clearly different marks. The teacher compares each pair with the marks hidden, then decides what is fair.
+Most AI tools for teachers mark the student. This one checks the marking, for a teacher who works alone and has nobody to compare with. A teacher loads the answers they have already marked, and Same Mark points to answers that read alike but got clearly different marks. The teacher compares each pair with the marks hidden, then decides what is fair.
 
-[Open the app](https://skypank-coder.github.io/second-marker/)
+[Open the app](https://skypank-coder.github.io/same-mark/)
 
 ![The opening screen shows two real answers that got 5 and 2](docs/opening.png)
 
@@ -59,6 +59,16 @@ Settings were fixed before these runs. The last three sets had never been used f
 ### A model that was trained and dropped
 
 A custom encoder was trained on about 5,700 marked answers ([`train.py`](research/train.py)). It beat the standard model on the validation exercises and then lost to it on unseen exams, so the app ships the standard one. Both results are in [`results.json`](research/results.json).
+
+## Related work
+
+This is not the first tool to compare marks on similar answers.
+
+- [Even Hand](https://even-hand.vercel.app) measures how differently several teaching assistants marked one course. It is a desktop program and needs more than one marker.
+- The University of Zurich has a [grading platform](https://www.df.uzh.ch/static/ai-assisted-grading/features/automation/text-similarity-analysis) that groups similar answers.
+- A [2013 paper](https://www.scitepress.org/Papers/2013/43856/43856.pdf) compared written feedback with marks to find uneven evaluations.
+
+Same Mark is built for one marker. It learns that person's own standard, asks them to judge again with the marks hidden, and opens in a browser with nothing to install.
 
 ## Limits
 

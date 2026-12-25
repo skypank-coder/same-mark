@@ -1,4 +1,4 @@
-"""Measure Second Marker against people.
+"""Measure Same Mark against people.
 
 Setup: give it only ONE human's marks and the answers. It flags marks that look out
 of line. Then look at what the OTHER human, marking the same answers independently,

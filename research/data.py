@@ -1,4 +1,4 @@
-"""Load the two open datasets used to train and test Second Marker.
+"""Load the two open datasets used to train and test Same Mark.
 
 Mohler ASAG (CC BY 4.0): 2,273 open-ended answers from a data structures course,
 each marked independently by two people.

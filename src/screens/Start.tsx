@@ -19,7 +19,7 @@ export function Start({ onLoad, onSample }: { onLoad: () => void; onSample: () =
       <div className="sheet">
         <Line className="line-head" mark={<span className="column-title">For marker's use</span>}>
           <h1 tabIndex={-1}>Would you give these two answers the same mark?</h1>
-          <p className="lede">Second Marker finds answers in a class that say the same thing but got different marks. Try one yourself.</p>
+          <p className="lede">Same Mark finds answers in a class that say the same thing but got different marks. Try one yourself.</p>
         </Line>
         <QuestionLine question={pair.question} max={pair.max} />
         {(['a', 'b'] as const).map((key) => (
@@ -49,7 +49,7 @@ export function Start({ onLoad, onSample }: { onLoad: () => void; onSample: () =
                 The first marker gave {pair.a.mark} and {pair.b.mark}.
               </p>
               <p>
-                These are real answers from the same class. The first marker was the course's teaching assistant. Another person marked both answers separately and gave them {pair.a.second} and {pair.b.second}. Second Marker finds pairs like this in your own
+                These are real answers from the same class. The first marker was the course's teaching assistant. Another person marked both answers separately and gave them {pair.a.second} and {pair.b.second}. Same Mark finds pairs like this in your own
                 marking, while there is still time to fix them.
               </p>
               <div className="actions">
@@ -72,7 +72,7 @@ export function Start({ onLoad, onSample }: { onLoad: () => void; onSample: () =
           <a href="https://hechingerreport.org/proof-points-last-name-skew-grades/">Read about the study</a>. For big exams, a second person often checks the marking. A teacher with one class usually has nobody.
         </p>
         <p>
-          Second Marker checks the marking. It never marks a student. It points to answers that read alike but got different marks, and you decide what is fair.
+          Same Mark checks the marking. It never marks a student. It points to answers that read alike but got different marks, and you decide what is fair.
         </p>
       </section>
     </>

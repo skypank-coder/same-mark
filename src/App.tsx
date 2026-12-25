@@ -153,12 +153,12 @@ export function App() {
         Skip to the paper
       </a>
       <header className="top">
-        <button className="brand" onClick={() => go('start')} aria-label="Second Marker, back to the start">
-          <svg viewBox="0 0 32 24" width="36" height="27" aria-hidden="true">
-            <path d="M3 13.5l5 6L18 4" className="tick-first" />
-            <path d="M13 15.5l4 4.5L28 5.5" className="tick-second" />
+        <button className="brand" onClick={() => go('start')} aria-label="Same Mark, back to the start">
+          <svg viewBox="0 0 32 24" width="34" height="26" aria-hidden="true">
+            <path d="M4 8c6.5-2 14.5-2.300 24-1.200" className="stroke-first" />
+            <path d="M4 17.5c7.5-1.800 15.5-1.900 24-.6" className="stroke-second" />
           </svg>
-          Second Marker
+          Same Mark
         </button>
         <nav aria-label="Site">
           <button className="text-button" onClick={() => go('load')}>
@@ -175,7 +175,7 @@ export function App() {
       <footer className="foot">
         <p>Your file is read inside this browser tab. Student work is never uploaded, and nothing is saved when you close the page.</p>
         <p>
-          <a href="https://github.com/skypank-coder/second-marker">Source code</a>
+          <a href="https://github.com/skypank-coder/same-mark">Source code</a>
         </p>
       </footer>
     </>
