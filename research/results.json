@@ -1,0 +1,140 @@
+{
+ "off_the_shelf": {
+  "settings": {
+   "sharpness": 8,
+   "prior": 0.05,
+   "min_gap": 0.25,
+   "min_evidence": 0.3,
+   "min_twin": 0.5
+  },
+  "validation": {
+   "mark_1": {
+    "answers": 435,
+    "flagged": 14,
+    "backed": 0.429,
+    "baseline": 0.227,
+    "signal_with_text": 0.051,
+    "signal_without_text": 0.013
+   },
+   "mark_2": {
+    "answers": 435,
+    "flagged": 79,
+    "backed": 0.759,
+    "baseline": 0.592,
+    "signal_with_text": 0.75,
+    "signal_without_text": 0.763
+   },
+   "both": {
+    "flagged": 93,
+    "backed": 0.71,
+    "baseline": 0.537,
+    "lift": 0.173,
+    "lift_95": [
+     0.104,
+     0.244
+    ]
+   }
+  },
+  "test": {
+   "mark_1": {
+    "answers": 1124,
+    "flagged": 46,
+    "backed": 0.391,
+    "baseline": 0.307,
+    "signal_with_text": -0.027,
+    "signal_without_text": -0.053
+   },
+   "mark_2": {
+    "answers": 1124,
+    "flagged": 204,
+    "backed": 0.716,
+    "baseline": 0.662,
+    "signal_with_text": 0.791,
+    "signal_without_text": 0.763
+   },
+   "both": {
+    "flagged": 250,
+    "backed": 0.656,
+    "baseline": 0.596,
+    "lift": 0.06,
+    "lift_95": [
+     0.02,
+     0.101
+    ]
+   }
+  },
+  "test_planted": {
+   "slips_found": 0.865,
+   "wrongly_flagged": 0.0338
+  }
+ },
+ "ours": {
+  "settings": {
+   "sharpness": 5,
+   "prior": 0.05,
+   "min_gap": 0.25,
+   "min_evidence": 0.1,
+   "min_twin": 0.7
+  },
+  "validation": {
+   "mark_1": {
+    "answers": 435,
+    "flagged": 10,
+    "backed": 0.7,
+    "baseline": 0.254,
+    "signal_with_text": 0.054,
+    "signal_without_text": 0.013
+   },
+   "mark_2": {
+    "answers": 435,
+    "flagged": 47,
+    "backed": 0.745,
+    "baseline": 0.587,
+    "signal_with_text": 0.74,
+    "signal_without_text": 0.763
+   },
+   "both": {
+    "flagged": 57,
+    "backed": 0.737,
+    "baseline": 0.528,
+    "lift": 0.209,
+    "lift_95": [
+     0.12,
+     0.3
+    ]
+   }
+  },
+  "test": {
+   "mark_1": {
+    "answers": 1124,
+    "flagged": 45,
+    "backed": 0.267,
+    "baseline": 0.246,
+    "signal_with_text": -0.026,
+    "signal_without_text": -0.053
+   },
+   "mark_2": {
+    "answers": 1124,
+    "flagged": 159,
+    "backed": 0.623,
+    "baseline": 0.617,
+    "signal_with_text": 0.779,
+    "signal_without_text": 0.763
+   },
+   "both": {
+    "flagged": 204,
+    "backed": 0.544,
+    "baseline": 0.535,
+    "lift": 0.009,
+    "lift_95": [
+     -0.038,
+     0.056
+    ]
+   }
+  },
+  "test_planted": {
+   "slips_found": 0.788,
+   "wrongly_flagged": 0.0551
+  }
+ }
+}

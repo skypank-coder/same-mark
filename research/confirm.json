@@ -1,0 +1,83 @@
+{
+ "settings": {
+  "sharpness": 8,
+  "min_gap": 0.3,
+  "usual_misses": 0,
+  "support": 4
+ },
+ "untouched": {
+  "saf_unseen_questions": {
+   "answers": 479,
+   "questions": 5,
+   "found": 0.489,
+   "found_range": [
+    0.32,
+    0.718
+   ],
+   "good_marks_flagged": 0.053,
+   "found_without_reading": 0.132
+  },
+  "scientsbank_unseen_questions": {
+   "answers": 733,
+   "questions": 15,
+   "found": 0.357,
+   "found_range": [
+    0.227,
+    0.478
+   ],
+   "good_marks_flagged": 0.151,
+   "found_without_reading": 0.034
+  },
+  "scientsbank_unseen_domains": {
+   "answers": 4562,
+   "questions": 45,
+   "found": 0.426,
+   "found_range": [
+    0.364,
+    0.482
+   ],
+   "good_marks_flagged": 0.118,
+   "found_without_reading": 0.021
+  }
+ },
+ "seen_before": {
+  "mohler_slips": {
+   "answers": 1124,
+   "questions": 41,
+   "found": 0.754,
+   "found_range": [
+    0.645,
+    0.883
+   ],
+   "good_marks_flagged": 0.007,
+   "found_without_reading": 0.367
+  },
+  "mohler_second_human": {
+   "flagged": 108,
+   "backed": 0.824,
+   "by_chance": 0.756,
+   "difference_95": [
+    0.01,
+    0.125
+   ],
+   "by_marker": [
+    {
+     "flagged": 23,
+     "backed": 0.435,
+     "by_chance": 0.308
+    },
+    {
+     "flagged": 85,
+     "backed": 0.929,
+     "by_chance": 0.877
+    }
+   ]
+  }
+ },
+ "drift_noticed": {
+  "0.0": 0.067,
+  "0.1": 0.383,
+  "0.2": 0.983,
+  "0.3": 1.0
+ }
+}
