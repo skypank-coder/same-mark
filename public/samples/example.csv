@@ -1,0 +1,53 @@
+Student,Question,Answer,Mark,Out of
+Student 1,What does the address (&) operator return?,This operator returns the memory address of its operand.,5,5
+Student 2,What does the address (&) operator return?,The address operator returns the memory address of its operand.,5,5
+Student 3,What does the address (&) operator return?,Returns memory address of its operand.,5,5
+Student 4,What does the address (&) operator return?,The address (&) operator returns the memory address of its operand.,5,5
+Student 5,What does the address (&) operator return?,Returns the memory address of its operand.,5,5
+Student 6,What does the address (&) operator return?,returns the place in memory of that element,3,5
+Student 7,What does the address (&) operator return?,The address of the where the data is stored: &b will return the address of b.,5,5
+Student 8,What does the address (&) operator return?,The & operator returns the address of a variable,5,5
+Student 9,What does the address (&) operator return?,"the ampersand (&) means ""pass by reference"". When the function is called, a pointer to the variable, instead of the variable itself, will be passed into the function.",3,5
+Student 10,What does the address (&) operator return?,& returns the memory address of its operand.,5,5
+Student 11,What does the address (&) operator return?,the address of the variable in memory,5,5
+Student 12,What does the address (&) operator return?,Returns the address location in memory of the item.,4,5
+Student 13,What does the address (&) operator return?,The address operator returns the memory address of its operand.,5,5
+Student 14,What does the address (&) operator return?,The & operator returns the memory address of the variable it precedes.,5,5
+Student 15,What does the address (&) operator return?,"The memory address of operand, 0x000000 or something along those lines.",5,5
+Student 16,What does the address (&) operator return?,The object's memory address.,5,5
+Student 17,What does the address (&) operator return?,the reference to a variable,4,5
+Student 18,What does the address (&) operator return?,returns the memory address of its operand,5,5
+Student 19,What does the address (&) operator return?,memory address of its operand,5,5
+Student 20,What does the address (&) operator return?,returns the address number of the specified variable,4,5
+Student 21,What does the address (&) operator return?,"It returns the memory address of it's operand. That is, if applied to a normal variable, it gives the variable's memory address, just as a pointer variable might.",5,5
+Student 22,What does the address (&) operator return?,The & is a unary operator that returns the memory address of its operand,5,5
+Student 23,What does the address (&) operator return?,the address of the variable it is attached to,3,5
+Student 24,What does the address (&) operator return?,the memory address of its operand,5,5
+Student 25,What does the address (&) operator return?,returns the address of what it is put in front of,4,5
+Student 26,What does the address (&) operator return?,returns a pointer,3,5
+Student 1,What is a function pointer?,A pointer that points to the memory address of the beginning part of a functions. pretty much the pointer points to the function so it can be called to execute.,5,5
+Student 2,What is a function pointer?,A function pointer is a pointer that contains the address of the function in memory.,5,5
+Student 3,What is a function pointer?,"Function Pointers are pointers, i.e. variables, which point to the address of a function.",5,5
+Student 4,What is a function pointer?,"A pointer to a function is the address where the code for the function resides. They can be passed to functions, returned from functions, stored in arrays and assigned to other pointers.",5,5
+Student 5,What is a function pointer?,It contains the address of the function in memory.,5,5
+Student 6,What is a function pointer?,when it is dereferenced a function pointer calls its function with zero or more arguments.,3,5
+Student 7,What is a function pointer?,a pointer to a function,2,5
+Student 8,What is a function pointer?,"A pointer to a function itself, contains the address of the function and can be used to call that function",5,5
+Student 9,What is a function pointer?,"Function Pointers are pointers, i.e. variables, which point to the address of a function.",5,5
+Student 10,What is a function pointer?,A pointer to a function that contains the addresses of the function.,5,5
+Student 11,What is a function pointer?,a pointer that contains the address of a function,5,5
+Student 12,What is a function pointer?,a function pointer is a pointer to a function. It can be used in substitution for calling a function.,5,5
+Student 13,What is a function pointer?,Points to the memory address of a function. Kind of like breaking a branch off of a tree object and hitting other objects with it.,5,5
+Student 14,What is a function pointer?,"They are pointers that contain the addresses to functions, they can be passed and returned from functions, as well as stored in arrays and assigned to other function pointers.",5,5
+Student 15,What is a function pointer?,Pointer variables that point to function addresses.,5,5
+Student 16,What is a function pointer?,Contains the address of the function in memory.,5,5
+Student 17,What is a function pointer?,"a pointer that points to a function itself, which allows passing a function as a parameter to another function.",3,5
+Student 18,What is a function pointer?,pointers that contain the addresses of functions.,5,5
+Student 19,What is a function pointer?,is a pointer that contains the address of a function,5,5
+Student 20,What is a function pointer?,a pointer that contains the address of the function definition,5,5
+Student 21,What is a function pointer?,"A function pointer contains the memory address of a function. Using a function pointer, a function can be passed to or returned by another function. Function pointers can also be stored in arrays.",5,5
+Student 22,What is a function pointer?,Function pointer is a pointer to a function. function pointer contains address of functions,5,5
+Student 23,What is a function pointer?,a pointer that contains the address of a function in memory.,5,5
+Student 24,What is a function pointer?,it contains the address of the function in memory,5,5
+Student 25,What is a function pointer?,it is a pointer that points to the address of a function.,5,5
+Student 26,What is a function pointer?,"When dereferenced, a function pointer invokes a function, passing it zero or more arguments just like a normal function. In programming languages like C, function pointers can be used to simplify code, such as replacing large switch statements.",4,5

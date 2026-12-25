@@ -177,6 +177,9 @@ export function Load({ onReady, onSample }: { onReady: (set: MarkedSet) => void;
             Read these cells
           </button>
         </div>
+        <p className="hint">
+          Not sure about the layout? <a href={`${import.meta.env.BASE_URL}samples/example.csv`} download="same-mark-example.csv">Download an example file</a> and load it here.
+        </p>
         {error && (
           <p className="problem" role="alert">
             {error}

@@ -69,6 +69,16 @@ test('finds a planted slip in an uploaded file and downloads the corrected marks
   expect(lines.filter((l) => l.endsWith('yes'))).toHaveLength(1)
 })
 
+test('the example file can be downloaded and loaded back', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Check my marking' }).click()
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('link', { name: 'Download an example file' }).click()])
+  await page.getByLabel('CSV file with answers and marks').setInputFiles(await download.path().then((p) => ({ name: 'same-mark-example.csv', mimeType: 'text/csv', buffer: readFileSync(p) })))
+  await page.getByRole('button', { name: 'Check these marks' }).click()
+  await results(page)
+  await expect(page.getByRole('button', { name: 'Start the second look' })).toBeVisible()
+})
+
 test('explains files it cannot use', async ({ page }) => {
   await page.goto('/')
   await page.getByRole('button', { name: 'Check my marking' }).click()
