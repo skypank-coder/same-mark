@@ -86,7 +86,7 @@ I changed 3% of the marks in real datasets on purpose, by about half of the maxi
 **It works best on short, factual answers.** On longer answers and in school science it finds fewer than half of the slips and flags more marks that are fine.
 
 <details>
-<summary><b>How the tests were kept fair, and two more results</b></summary>
+<summary><b>How the tests were kept fair, and three more results</b></summary>
 
 <br>
 
