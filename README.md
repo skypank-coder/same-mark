@@ -65,7 +65,7 @@ A custom encoder was trained on about 5,700 marked answers ([`train.py`](researc
 This is not the first tool to compare marks on similar answers.
 
 - [Even Hand](https://even-hand.vercel.app) measures how differently several teaching assistants marked one course. It is a desktop program and needs more than one marker.
-- The University of Zurich has a [grading platform](https://www.df.uzh.ch/static/ai-assisted-grading/features/automation/text-similarity-analysis) that groups similar answers.
+- [How Consistent Are Humans When Grading Programming Assignments?](https://arxiv.org/abs/2409.12967) asked 28 people to grade the same student work and measured how much they differed.
 - A [2013 paper](https://www.scitepress.org/Papers/2013/43856/43856.pdf) compared written feedback with marks to find uneven evaluations.
 
 Same Mark is built for one marker. It learns that person's own standard, asks them to judge again with the marks hidden, and opens in a browser with nothing to install.
