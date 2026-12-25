@@ -28,7 +28,7 @@ For big exams, a second person often checks the marking. A teacher with one clas
 
 ## What it does
 
-| | |
+| Step | What happens |
 |---|---|
 | **Reads the marks you already have** | Drop in a CSV, paste cells from a spreadsheet, or use a Google Forms quiz export as it is. |
 | **Rings the marks that look out of line** | It learns your own standard from your marks and shows where you moved away from it. |
