@@ -1,0 +1,16 @@
+{
+  "question": "What is a function pointer?",
+  "max": 5,
+  "a": {
+    "text": "A pointer to a function that contains the addresses of the function.",
+    "mark": 5.0,
+    "second": 5.0,
+    "low": false
+  },
+  "b": {
+    "text": "a pointer to a function",
+    "mark": 2.0,
+    "second": 5.0,
+    "low": true
+  }
+}
