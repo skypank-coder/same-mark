@@ -4,7 +4,7 @@
 
 Most AI tools for teachers mark the student. This one checks the marking. A teacher loads the answers they have already marked, and Second Marker points to answers that read alike but got clearly different marks. The teacher compares each pair with the marks hidden, then decides what is fair.
 
-[Open the app](https://second-marker.vercel.app)
+[Open the app](https://skypank-coder.github.io/second-marker/)
 
 ![The opening screen shows two real answers that got 5 and 2](docs/opening.png)
 
