@@ -1,0 +1,10 @@
+node_modules
+dist
+research/.cache
+research/__pycache__
+test-results
+playwright-report
+.vercel
+*.log
+public/ort
+.claude
