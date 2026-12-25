@@ -153,7 +153,7 @@ export function App() {
         Skip to the paper
       </a>
       <header className="top">
-        <button className="brand" onClick={() => go('start')} aria-label="Same Mark, back to the start">
+        <button className="brand" onClick={() => go('start')} aria-label="Home, Same Mark">
           <svg viewBox="0 0 32 24" width="34" height="26" aria-hidden="true">
             <path d="M4 8c6.5-2 14.5-2.300 24-1.200" className="stroke-first" />
             <path d="M4 17.5c7.5-1.800 15.5-1.900 24-.6" className="stroke-second" />

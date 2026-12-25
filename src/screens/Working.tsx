@@ -29,7 +29,7 @@ export function Working({ progress, failure, onStop, onRetry }: { progress: { do
     <div className="sheet">
       <Line className="line-head">
         <h1 tabIndex={-1}>{started ? 'Reading the answers' : 'Getting the reader ready'}</h1>
-        <p className="lede">{started ? 'Each answer is compared with every other answer to the same question.' : 'The language model is about 30 MB. It downloads once, then your browser keeps it.'}</p>
+        <p className="lede">{started ? 'Each answer is compared with every other answer to the same question.' : 'The language model is about 22 MB. It downloads once, then your browser keeps it.'}</p>
       </Line>
       <Line className="line-action">
         <progress max={progress.total || 1} value={started ? progress.done : undefined} aria-label="Answers read" />

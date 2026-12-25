@@ -19,7 +19,7 @@ test('opening pair to finished record, with nothing sent elsewhere @phone', asyn
 
   await page.goto('/')
   await expect(page.getByRole('img', { name: /marker gave/ })).toHaveCount(0)
-  await page.getByRole('button', { name: 'Same mark' }).click()
+  await page.getByRole('button', { name: 'Same mark', exact: true }).click()
   await expect(page.getByText('A second marker agreed with you.')).toBeVisible()
   await page.getByRole('button', { name: 'Check this whole class' }).click()
   await results(page)
@@ -102,7 +102,7 @@ test('still shows a sample when the model cannot load, and says so', async ({ pa
 test('every screen passes the accessibility scan @phone', async ({ page }) => {
   await page.goto('/')
   await accessible(page)
-  await page.getByRole('button', { name: 'Same mark' }).click()
+  await page.getByRole('button', { name: 'Same mark', exact: true }).click()
   await accessible(page)
   await page.getByRole('button', { name: 'Check this whole class' }).click()
   await results(page)
