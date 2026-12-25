@@ -19,8 +19,6 @@ function localRuntime(): Plugin {
 const headers = { 'Cross-Origin-Opener-Policy': 'same-origin', 'Cross-Origin-Embedder-Policy': 'require-corp' }
 
 export default defineConfig({
-  // GitHub Pages serves the app from a folder named after the repository.
-  base: process.env.BASE_PATH ?? '/',
   plugins: [react(), localRuntime()],
   worker: { format: 'es' },
   test: { include: ['tests/**/*.test.ts'] },
