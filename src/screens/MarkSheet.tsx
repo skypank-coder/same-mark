@@ -28,7 +28,7 @@ export function MarkSheet({ set, analysis, decisions, notice, onOpen, onRecord }
           {n === 0 ? 'No answers read alike but got clearly different marks.' : done === n ? 'You have looked at all of them.' : 'Each one is out of line with the marks you gave to similar answers.'}
         </p>
         {notice && <p className="hint">{notice}</p>}
-        {analysis.skipped > 0 && <p className="hint">{analysis.skipped} answers were left out, because their question has fewer than 6 written answers to compare.</p>}
+        {analysis.skipped > 0 && <p className="hint">{analysis.skipped} {analysis.skipped === 1 ? 'answer was' : 'answers were'} left out, because the question has fewer than 6 written answers to compare.</p>}
         {n > 0 && (
           <div className="actions">
             {done < n && (

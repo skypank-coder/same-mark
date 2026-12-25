@@ -6,6 +6,7 @@ import type { MarkedSet } from '../engine/types'
 import { SAMPLES } from '../samples'
 
 const LIMIT = 3000
+const count = (n: number, thing: string) => `${n} ${thing}${n === 1 ? '' : 's'}`
 
 export function Load({ onReady, onSample }: { onReady: (set: MarkedSet) => void; onSample: (id: string) => void }) {
   const [table, setTable] = useState<Table | null>(null)
@@ -75,7 +76,7 @@ export function Load({ onReady, onSample }: { onReady: (set: MarkedSet) => void;
         <Line className="line-head">
           <h1 tabIndex={-1}>{form ? 'This looks like a Google Forms quiz' : 'Are these the right columns?'}</h1>
           <p className="lede">
-            {form ? `It has ${new Set(form.rows.map((r) => r.question)).size} questions and ${form.rows.length} marked answers.` : `${table.rows.length} rows from ${title}. Check the columns, then start.`}
+            {form ? `It has ${count(new Set(form.rows.map((r) => r.question)).size, 'question')} and ${count(form.rows.length, 'marked answer')}.` : `${count(table.rows.length, 'row')} from ${title}. Check the columns, then start.`}
           </p>
         </Line>
         {!form && (
